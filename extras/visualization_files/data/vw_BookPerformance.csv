@@ -1,0 +1,31 @@
+BookID,Title,Author,Genre,Publisher,ListPrice,UnitsSold,OrderCount,Revenue,UnitsTradedIn,InventoryQty,RevenueRank,RankInGenre
+30,Running the Numbers,Grace Whitaker,Biography,HarperCollins,26.99,17,15,454.78,0,18,25,1
+14,Wild Orchid Country,Samuel Okoro,Biography,HarperCollins,23.99,13,12,308.27,1,22,29,2
+21,The Fox Who Counted Stars,Lily Okafor,Children's,Scholastic,9.99,67,53,658.83,5,33,14,1
+19,The Kitchen Almanac,Theo Marchetti,Cookbook,HarperCollins,29.99,30,21,895.2,2,11,8,1
+22,Echoes of Avalon: Iron and Ember,Rowan Blake,Fantasy,Scholastic,18.99,57,42,1056.78,1,13,5,1
+9,Echoes of Avalon,Rowan Blake,Fantasy,Scholastic,17.99,58,47,1029.92,3,5,6,2
+10,The Paper Kingdom,Mei Lin Zhao,Fantasy,Scholastic,15.99,36,30,566.04,4,18,19,3
+1,The Silent Orchard,Rina Hale,Fiction,Penguin Random House,15.99,68,53,1072.92,3,26,4,1
+15,Beneath the Amber Sky,Lucia Ferraro,Fiction,Penguin Random House,16.99,55,42,919.15,0,5,7,2
+8,The Last Bookshop,Clara Jennings,Fiction,Macmillan,16.99,47,43,790.88,4,17,9,3
+27,Tides of Memory,Ines Carvalho,Fiction,Macmillan,16.99,27,21,456.18,1,18,24,4
+6,The Cartographer's Daughter,Felix Grant,Historical Fiction,Penguin Random House,18.99,33,30,617.97,5,9,15,1
+12,The Longest Winter,Greta Johansson,Historical Fiction,Hachette,19.99,26,20,519.74,3,20,22,2
+25,Garden of Ash,Celeste Moreau,Historical Fiction,Hachette,17.99,22,18,393.08,0,9,26,3
+28,The Mapmaker's Apprentice,Felix Grant,Historical Fiction,Penguin Random House,18.99,18,15,341.82,1,17,28,4
+16,The Glass Lighthouse,Marisol Vega,Mystery,Penguin Random House,17.99,73,55,1305.17,6,8,1,1
+26,Boston After Dark,Patrick Doyle,Mystery,Simon and Schuster,15.99,48,42,748.32,2,21,11,2
+2,Midnight in Lisbon,Thomas Oduya,Mystery,HarperCollins,17.99,33,30,573.71,3,15,18,3
+5,A Thousand Quiet Mornings,Noor Siddiqui,Non-Fiction,Hachette,20.99,33,26,683.22,7,18,12,1
+24,A Brief History of Lanterns,Omar Haddad,Non-Fiction,Penguin Random House,24.99,21,18,509.79,0,10,23,2
+11,Salt and Starlight,Diego Marin,Poetry,Small Press Distribution,12.99,28,22,363.72,0,9,27,1
+29,Small Poems for Long Nights,Diego Marin,Poetry,Small Press Distribution,12.99,17,15,220.83,0,5,30,2
+4,Harbor Lights,Evelyn Cross,Romance,Simon and Schuster,15.99,36,30,563.64,2,31,20,1
+18,Letters from the Harbor,Abigail Shaw,Romance,Simon and Schuster,14.99,36,28,530.64,0,11,21,2
+3,The Algorithm of Us,Dana Park,Sci-Fi,Macmillan,22.99,53,44,1197.77,3,42,2,1
+13,Clockwork Hearts,Priya Deshmukh,Sci-Fi,Macmillan,16.99,40,34,666.85,2,26,13,2
+17,Orbit of Small Things,Kenji Arata,Sci-Fi,Macmillan,18.99,32,26,601.98,1,17,16,3
+20,"Small Habits, Big Days",Renee Calloway,Self-Help,Hachette,21.99,50,39,1099.5,2,18,3,1
+7,Signal and Noise,Anya Volkov,Thriller,HarperCollins,12.99,60,52,771.6,6,15,10,1
+23,Northbound,Hannah Lindqvist,Thriller,HarperCollins,16.99,35,26,592.1,1,14,17,2

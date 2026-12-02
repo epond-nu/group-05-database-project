@@ -1,0 +1,1977 @@
+{
+  "compatibilityLevel": 1567,
+  "model": {
+    "culture": "en-US",
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "sourceQueryCulture": "en-US",
+    "tables": [
+      {
+        "name": "vw_SalesDetail",
+        "lineageTag": "ed20cba7-848d-5349-a38c-f4e71d06a25b",
+        "columns": [
+          {
+            "name": "OrderLineID",
+            "dataType": "int64",
+            "sourceColumn": "OrderLineID",
+            "lineageTag": "8818b3bd-acfe-55c8-916e-4ff56aa4856e",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0"
+          },
+          {
+            "name": "OrderID",
+            "dataType": "int64",
+            "sourceColumn": "OrderID",
+            "lineageTag": "38daaee1-ffbb-5e6a-a5f9-94b316fab673",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0"
+          },
+          {
+            "name": "OrderDate",
+            "dataType": "dateTime",
+            "sourceColumn": "OrderDate",
+            "lineageTag": "d4192d82-b622-5b44-ae8d-53e7aed87fb0",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "General Date"
+          },
+          {
+            "name": "OrderDay",
+            "dataType": "dateTime",
+            "sourceColumn": "OrderDay",
+            "lineageTag": "19d5ee21-2394-5594-a3b5-506bb9d49151",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "Short Date"
+          },
+          {
+            "name": "OrderMonth",
+            "dataType": "dateTime",
+            "sourceColumn": "OrderMonth",
+            "lineageTag": "2cf12dbe-ae2d-5f9c-941b-ad3f796e9daa",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "Short Date"
+          },
+          {
+            "name": "OrderStatus",
+            "dataType": "string",
+            "sourceColumn": "OrderStatus",
+            "lineageTag": "5dd878ed-3207-52fc-8a47-dcd7af10f4f6",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ]
+          },
+          {
+            "name": "SalesChannel",
+            "dataType": "string",
+            "sourceColumn": "SalesChannel",
+            "lineageTag": "bc3bdb94-9176-5c1d-8d10-773dbf98536a",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ]
+          },
+          {
+            "name": "TerminalLocation",
+            "dataType": "string",
+            "sourceColumn": "TerminalLocation",
+            "lineageTag": "24fc1d97-c575-5509-a6b4-9fbb6910b278",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ]
+          },
+          {
+            "name": "PaymentMethod",
+            "dataType": "string",
+            "sourceColumn": "PaymentMethod",
+            "lineageTag": "e4e7edbd-a3e7-5158-a74e-d490c524dbd9",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ]
+          },
+          {
+            "name": "CustomerID",
+            "dataType": "int64",
+            "sourceColumn": "CustomerID",
+            "lineageTag": "de7c6652-ae1c-5947-8124-e47a5a4b98f8",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0"
+          },
+          {
+            "name": "CustomerName",
+            "dataType": "string",
+            "sourceColumn": "CustomerName",
+            "lineageTag": "9784d8bb-9bde-5cc1-a4a3-5aea4450b768",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ]
+          },
+          {
+            "name": "CustomerCity",
+            "dataType": "string",
+            "sourceColumn": "CustomerCity",
+            "lineageTag": "5a72f09a-98fc-5b7b-b31f-0b6ef44683e2",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ]
+          },
+          {
+            "name": "MembershipAtPurchase",
+            "dataType": "string",
+            "sourceColumn": "MembershipAtPurchase",
+            "lineageTag": "c65dcd2c-8665-5bae-a1cd-86cc87c43d55",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ]
+          },
+          {
+            "name": "BookID",
+            "dataType": "int64",
+            "sourceColumn": "BookID",
+            "lineageTag": "54c7571a-3329-5db5-b744-4a1f070287a9",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0"
+          },
+          {
+            "name": "Title",
+            "dataType": "string",
+            "sourceColumn": "Title",
+            "lineageTag": "d5c96ea5-f8c4-5ed5-b468-e96441da8297",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ]
+          },
+          {
+            "name": "Author",
+            "dataType": "string",
+            "sourceColumn": "Author",
+            "lineageTag": "961bd9eb-b534-5ae1-874e-3644365eb88d",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ]
+          },
+          {
+            "name": "Genre",
+            "dataType": "string",
+            "sourceColumn": "Genre",
+            "lineageTag": "e351f60d-bf49-5fe9-96c7-fd506c3b389e",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ]
+          },
+          {
+            "name": "Publisher",
+            "dataType": "string",
+            "sourceColumn": "Publisher",
+            "lineageTag": "110ed2e0-5f8e-5ff3-b7c8-4ae9b42561c4",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ]
+          },
+          {
+            "name": "Qty",
+            "dataType": "int64",
+            "sourceColumn": "Qty",
+            "lineageTag": "ceaa839d-bd52-59fa-9581-4832693b8747",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0"
+          },
+          {
+            "name": "UnitPrice",
+            "dataType": "double",
+            "sourceColumn": "UnitPrice",
+            "lineageTag": "68a5ab2d-5859-5918-91f2-805ee272bc9c",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "\\$#,0.00;(\\$#,0.00);\\$#,0.00"
+          },
+          {
+            "name": "GrossAmount",
+            "dataType": "double",
+            "sourceColumn": "GrossAmount",
+            "lineageTag": "d88b060c-982d-50dc-97a3-2854bb745374",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "\\$#,0.00;(\\$#,0.00);\\$#,0.00"
+          },
+          {
+            "name": "AllocatedDiscount",
+            "dataType": "double",
+            "sourceColumn": "AllocatedDiscount",
+            "lineageTag": "5de609a8-56e4-5849-9515-92fda6bc4841",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "\\$#,0.00;(\\$#,0.00);\\$#,0.00"
+          },
+          {
+            "name": "NetAmount",
+            "dataType": "double",
+            "sourceColumn": "NetAmount",
+            "lineageTag": "8c587f99-52e9-5f34-b5b4-e542c0fd9c61",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "\\$#,0.00;(\\$#,0.00);\\$#,0.00"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "vw_SalesDetail",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Sql.Database(Server, Database),",
+                "    View = Source{[Schema = \"dbo\", Item = \"vw_SalesDetail\"]}[Data]",
+                "in",
+                "    View"
+              ]
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Net Sales",
+            "expression": [
+              "CALCULATE ( SUM ( vw_SalesDetail[NetAmount] ), vw_SalesDetail[OrderStatus] <> \"Cancelled\" )"
+            ],
+            "lineageTag": "bbcbe713-9197-5c9f-9167-ff7e816d8063",
+            "formatString": "\\$#,0;(\\$#,0);\\$#,0"
+          },
+          {
+            "name": "Gross Sales",
+            "expression": [
+              "CALCULATE ( SUM ( vw_SalesDetail[GrossAmount] ), vw_SalesDetail[OrderStatus] <> \"Cancelled\" )"
+            ],
+            "lineageTag": "08bb74db-1bd7-5a69-a0e4-027ee1ecaba0",
+            "formatString": "\\$#,0;(\\$#,0);\\$#,0"
+          },
+          {
+            "name": "Member Discounts",
+            "expression": [
+              "CALCULATE ( SUM ( vw_SalesDetail[AllocatedDiscount] ), vw_SalesDetail[OrderStatus] <> \"Cancelled\", vw_SalesDetail[MembershipAtPurchase] <> \"No Membership\" )"
+            ],
+            "lineageTag": "0dff45f1-c0ed-58d6-ac77-258e12cf5343",
+            "formatString": "\\$#,0;(\\$#,0);\\$#,0"
+          },
+          {
+            "name": "Orders",
+            "expression": [
+              "CALCULATE ( DISTINCTCOUNT ( vw_SalesDetail[OrderID] ), vw_SalesDetail[OrderStatus] <> \"Cancelled\" )"
+            ],
+            "lineageTag": "069ccee7-60e8-50b9-a2bd-345b021fdfae",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Cancelled Orders",
+            "expression": [
+              "CALCULATE ( DISTINCTCOUNT ( vw_SalesDetail[OrderID] ), vw_SalesDetail[OrderStatus] = \"Cancelled\" )"
+            ],
+            "lineageTag": "383a528e-6a9b-560b-8a1d-9b1466113cab",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Units Sold",
+            "expression": [
+              "CALCULATE ( SUM ( vw_SalesDetail[Qty] ), vw_SalesDetail[OrderStatus] <> \"Cancelled\" )"
+            ],
+            "lineageTag": "1f7399f7-5185-5521-b0ac-ab0ebe18c249",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Avg Order Value",
+            "expression": [
+              "DIVIDE ( [Net Sales], [Orders] )"
+            ],
+            "lineageTag": "1e1bfd05-62b5-5fc4-bf9a-366a3fb0cf84",
+            "formatString": "\\$#,0.00;(\\$#,0.00);\\$#,0.00"
+          },
+          {
+            "name": "Online Share",
+            "expression": [
+              "DIVIDE ( CALCULATE ( [Net Sales], vw_SalesDetail[SalesChannel] = \"Online\" ), [Net Sales] )"
+            ],
+            "lineageTag": "20a73db5-6655-50c1-8abf-3b91e4aa3939",
+            "formatString": "0.0%;-0.0%;0.0%"
+          },
+          {
+            "name": "Net Sales Previous Month",
+            "expression": [
+              "CALCULATE ( [Net Sales], DATEADD ( 'Date'[Date], -1, MONTH ) )"
+            ],
+            "lineageTag": "0b4a41a0-79fb-55cf-a2ec-b429fb4ba8ff",
+            "formatString": "\\$#,0;(\\$#,0);\\$#,0"
+          },
+          {
+            "name": "Net Sales MoM %",
+            "expression": [
+              "DIVIDE ( [Net Sales] - [Net Sales Previous Month], [Net Sales Previous Month] )"
+            ],
+            "lineageTag": "6aa7c5f9-00c5-596a-80dd-0f9479fd0989",
+            "formatString": "0.0%;-0.0%;0.0%"
+          },
+          {
+            "name": "Active Customers",
+            "expression": [
+              "CALCULATE ( DISTINCTCOUNT ( vw_SalesDetail[CustomerID] ), vw_SalesDetail[OrderStatus] <> \"Cancelled\" )"
+            ],
+            "lineageTag": "d9e5b850-118d-5b28-a023-152dd67a8ad4",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Avg Order Value (10+ orders)",
+            "expression": [
+              "IF ( [Orders] >= 10, [Avg Order Value] )"
+            ],
+            "lineageTag": "ac3b9693-07a7-59dc-b2e7-ab1a444b37ba",
+            "formatString": "\\$#,0.00;(\\$#,0.00);\\$#,0.00"
+          },
+          {
+            "name": "AOV Bar Color",
+            "expression": [
+              "IF ( SELECTEDVALUE ( vw_SalesDetail[MembershipAtPurchase] ) = \"No Membership\", \"#257DE0\", \"#C9CED6\" )"
+            ],
+            "lineageTag": "2904b5f8-3398-5371-9fc0-8670612f8b8f"
+          },
+          {
+            "name": "Net Sales (Top 8 Genres)",
+            "expression": [
+              "VAR CurrentSales = [Net Sales]",
+              "VAR GenreRank = RANKX ( ALLSELECTED ( vw_SalesDetail[Genre] ), [Net Sales] )",
+              "RETURN IF ( NOT ISBLANK ( CurrentSales ) && GenreRank <= 8, CurrentSales )"
+            ],
+            "lineageTag": "ab610eb6-dd73-5187-aa75-ffd9084b5870",
+            "formatString": "\\$#,0;(\\$#,0);\\$#,0"
+          },
+          {
+            "name": "Net Sales (Top 10 Titles)",
+            "expression": [
+              "VAR CurrentSales = [Net Sales]",
+              "VAR TitleRank = RANKX ( ALLSELECTED ( vw_SalesDetail[Title] ), [Net Sales] )",
+              "RETURN IF ( NOT ISBLANK ( CurrentSales ) && TitleRank <= 10, CurrentSales )"
+            ],
+            "lineageTag": "7b9e4ff5-e94b-5b62-96f9-d45a1c782a42",
+            "formatString": "\\$#,0;(\\$#,0);\\$#,0"
+          }
+        ]
+      },
+      {
+        "name": "vw_CustomerSummary",
+        "lineageTag": "fd571d5b-e71b-555c-b7dc-4da35452c4bb",
+        "columns": [
+          {
+            "name": "CustomerID",
+            "dataType": "int64",
+            "sourceColumn": "CustomerID",
+            "lineageTag": "6f2a089b-197b-539c-b6fc-97d34675f03a",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0"
+          },
+          {
+            "name": "CustomerName",
+            "dataType": "string",
+            "sourceColumn": "CustomerName",
+            "lineageTag": "05f04b1b-04b4-5f43-804d-6a7ebc11f868",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ]
+          },
+          {
+            "name": "City",
+            "dataType": "string",
+            "sourceColumn": "City",
+            "lineageTag": "37131a62-8d64-5975-a606-30012a190baa",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ]
+          },
+          {
+            "name": "State",
+            "dataType": "string",
+            "sourceColumn": "State",
+            "lineageTag": "844a3d0a-dcbb-594a-9ace-0329cfe33309",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ]
+          },
+          {
+            "name": "CustomerSince",
+            "dataType": "dateTime",
+            "sourceColumn": "CustomerSince",
+            "lineageTag": "37e8514d-1e25-5b5f-b428-952cbb8580d3",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "Short Date"
+          },
+          {
+            "name": "CurrentMembership",
+            "dataType": "string",
+            "sourceColumn": "CurrentMembership",
+            "lineageTag": "1c54acce-a933-58b9-ba09-5ad23ce71ff8",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ]
+          },
+          {
+            "name": "CurrentDiscountRate",
+            "dataType": "double",
+            "sourceColumn": "CurrentDiscountRate",
+            "lineageTag": "e5db9291-887c-58f8-ae7d-3f37a0599340",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0%"
+          },
+          {
+            "name": "OrderCount",
+            "dataType": "int64",
+            "sourceColumn": "OrderCount",
+            "lineageTag": "3887809a-a841-5417-abc0-5b2e25633ae1",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0"
+          },
+          {
+            "name": "LifetimeSpend",
+            "dataType": "double",
+            "sourceColumn": "LifetimeSpend",
+            "lineageTag": "126a257d-d461-58d8-8835-4026edc54fe5",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "\\$#,0.00;(\\$#,0.00);\\$#,0.00"
+          },
+          {
+            "name": "AvgOrderValue",
+            "dataType": "double",
+            "sourceColumn": "AvgOrderValue",
+            "lineageTag": "e988d5da-1bc2-59bb-86b4-ca07c958fa2c",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "\\$#,0.00;(\\$#,0.00);\\$#,0.00"
+          },
+          {
+            "name": "FirstOrderDate",
+            "dataType": "dateTime",
+            "sourceColumn": "FirstOrderDate",
+            "lineageTag": "e169e3e7-d1ca-597b-ab21-346cdab6438d",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "Short Date"
+          },
+          {
+            "name": "LastOrderDate",
+            "dataType": "dateTime",
+            "sourceColumn": "LastOrderDate",
+            "lineageTag": "788bf68f-ec8b-5dca-9ed1-5fdd266dbb0e",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "Short Date"
+          },
+          {
+            "name": "DaysSinceLastOrder",
+            "dataType": "int64",
+            "sourceColumn": "DaysSinceLastOrder",
+            "lineageTag": "e13c4402-a6ac-5d86-a350-c2b5c39f89c0",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0"
+          },
+          {
+            "name": "CustomerSegment",
+            "dataType": "string",
+            "sourceColumn": "CustomerSegment",
+            "lineageTag": "3a2e2c7b-0994-5e85-afd8-02174fca75bd",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ]
+          },
+          {
+            "name": "TradeIns",
+            "dataType": "int64",
+            "sourceColumn": "TradeIns",
+            "lineageTag": "075b1ee1-1ed1-59b2-be30-6fa58348d5ca",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0"
+          },
+          {
+            "name": "TradeInCredit",
+            "dataType": "double",
+            "sourceColumn": "TradeInCredit",
+            "lineageTag": "073beee4-82f5-5522-b3fa-3f9ace993ece",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "\\$#,0.00;(\\$#,0.00);\\$#,0.00"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "vw_CustomerSummary",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Sql.Database(Server, Database),",
+                "    View = Source{[Schema = \"dbo\", Item = \"vw_CustomerSummary\"]}[Data],",
+                "    Result = Table.RemoveColumns(View, {\"Email\"})",
+                "in",
+                "    Result"
+              ]
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Registered Customers",
+            "expression": [
+              "COUNTROWS ( vw_CustomerSummary )"
+            ],
+            "lineageTag": "82ca9722-97c5-5f3f-aa7a-bbf324a1cb44",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Customer Spend",
+            "expression": [
+              "VAR Spend = SUM ( vw_CustomerSummary[LifetimeSpend] ) RETURN IF ( Spend > 0, Spend )"
+            ],
+            "lineageTag": "51a3e86f-2185-5188-bc47-49c164f6694b",
+            "formatString": "\\$#,0;(\\$#,0);\\$#,0"
+          },
+          {
+            "name": "VIP Spend Share",
+            "expression": [
+              "DIVIDE ( CALCULATE ( SUM ( vw_CustomerSummary[LifetimeSpend] ), vw_CustomerSummary[CustomerSegment] = \"VIP\" ), SUM ( vw_CustomerSummary[LifetimeSpend] ) )"
+            ],
+            "lineageTag": "434b8b40-dcce-53cb-b9a6-b1dad86245f3",
+            "formatString": "0.0%;-0.0%;0.0%"
+          },
+          {
+            "name": "Top 10 Customer Spend",
+            "expression": [
+              "VAR Spend = SUM ( vw_CustomerSummary[LifetimeSpend] )",
+              "VAR SpendRank = RANKX ( ALL ( vw_CustomerSummary ), CALCULATE ( SUM ( vw_CustomerSummary[LifetimeSpend] ) ) )",
+              "RETURN IF ( SpendRank <= 10, Spend )"
+            ],
+            "lineageTag": "f2663f82-4362-587f-a3d7-05b43e1f1c53",
+            "formatString": "\\$#,0;(\\$#,0);\\$#,0"
+          }
+        ]
+      },
+      {
+        "name": "vw_InventoryStatus",
+        "lineageTag": "d6a677a9-ba2c-5eb8-8046-ee28884f587d",
+        "columns": [
+          {
+            "name": "BookID",
+            "dataType": "int64",
+            "sourceColumn": "BookID",
+            "lineageTag": "85c7b671-bf95-5cda-a96d-4da7112ba61e",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0"
+          },
+          {
+            "name": "Title",
+            "dataType": "string",
+            "sourceColumn": "Title",
+            "lineageTag": "5c20ae38-94f2-5471-aaef-16385ac6bbb4",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ]
+          },
+          {
+            "name": "Genre",
+            "dataType": "string",
+            "sourceColumn": "Genre",
+            "lineageTag": "69fbc4e9-a0a6-5a03-a455-9b7c53f7b0ce",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ]
+          },
+          {
+            "name": "ListPrice",
+            "dataType": "double",
+            "sourceColumn": "ListPrice",
+            "lineageTag": "3e4c1a2c-d861-5947-b5ae-2c977a673fdb",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "\\$#,0.00;(\\$#,0.00);\\$#,0.00"
+          },
+          {
+            "name": "InventoryQty",
+            "dataType": "int64",
+            "sourceColumn": "InventoryQty",
+            "lineageTag": "52288e76-7930-5dc6-bf45-b33341cf349f",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0"
+          },
+          {
+            "name": "MinimumQty",
+            "dataType": "int64",
+            "sourceColumn": "MinimumQty",
+            "lineageTag": "e000be2e-91fb-57a4-90f6-c6dd46a9e273",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0"
+          },
+          {
+            "name": "QtyOnOrder",
+            "dataType": "int64",
+            "sourceColumn": "QtyOnOrder",
+            "lineageTag": "f9ce16cc-e734-5801-8359-b6bbea8e17f0",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0"
+          },
+          {
+            "name": "UnitsSoldLast90Days",
+            "dataType": "int64",
+            "sourceColumn": "UnitsSoldLast90Days",
+            "lineageTag": "523c9933-9de4-5dcb-a0c8-74e2d485d00f",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0"
+          },
+          {
+            "name": "DaysOfCover",
+            "dataType": "double",
+            "sourceColumn": "DaysOfCover",
+            "lineageTag": "2d82ed60-efa6-5963-a9dc-da8bd893f249",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0.0"
+          },
+          {
+            "name": "StockStatus",
+            "dataType": "string",
+            "sourceColumn": "StockStatus",
+            "lineageTag": "11fcdd07-7a83-5038-b32e-041777db9867",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ]
+          },
+          {
+            "name": "RetailValue",
+            "dataType": "double",
+            "sourceColumn": "RetailValue",
+            "lineageTag": "9aef9087-9ae0-544e-8c92-18ff0be5ae97",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "\\$#,0.00;(\\$#,0.00);\\$#,0.00"
+          },
+          {
+            "name": "LastRestockDate",
+            "dataType": "dateTime",
+            "sourceColumn": "LastRestockDate",
+            "lineageTag": "20882776-851f-55ca-af21-776582776bdf",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "General Date"
+          },
+          {
+            "name": "LastUpdated",
+            "dataType": "dateTime",
+            "sourceColumn": "LastUpdated",
+            "lineageTag": "62c1e5bb-61ca-572f-a7d2-9d3ed5bfacaf",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "General Date"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "vw_InventoryStatus",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Sql.Database(Server, Database),",
+                "    View = Source{[Schema = \"dbo\", Item = \"vw_InventoryStatus\"]}[Data]",
+                "in",
+                "    View"
+              ]
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Titles",
+            "expression": [
+              "COUNTROWS ( vw_InventoryStatus )"
+            ],
+            "lineageTag": "03433fa7-33ca-53fc-af8a-60342fa92826",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Titles To Reorder",
+            "expression": [
+              "CALCULATE ( COUNTROWS ( vw_InventoryStatus ), vw_InventoryStatus[StockStatus] IN { \"Reorder Now\", \"Out of Stock\" } )"
+            ],
+            "lineageTag": "f99f969c-3ff8-56a5-a514-4385bede87f0",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Units In Stock",
+            "expression": [
+              "SUM ( vw_InventoryStatus[InventoryQty] )"
+            ],
+            "lineageTag": "a3e48548-944a-528f-8544-336a1c7a7874",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Inventory Retail Value",
+            "expression": [
+              "SUM ( vw_InventoryStatus[RetailValue] )"
+            ],
+            "lineageTag": "2e1a017c-46ad-5aab-99ba-2c5b1caf9f38",
+            "formatString": "\\$#,0;(\\$#,0);\\$#,0"
+          },
+          {
+            "name": "Status Color",
+            "expression": [
+              "SWITCH ( SELECTEDVALUE ( vw_InventoryStatus[StockStatus] ), \"Healthy\", \"#0AAC23\", \"Low\", \"#FBB315\", \"#DC3C3D\" )"
+            ],
+            "lineageTag": "eecffbb0-e8b6-539c-87be-14747275d65a"
+          },
+          {
+            "name": "Watch List In Stock",
+            "expression": [
+              "IF ( SELECTEDVALUE ( vw_InventoryStatus[StockStatus] ) <> \"Healthy\", SUM ( vw_InventoryStatus[InventoryQty] ) )"
+            ],
+            "lineageTag": "c97f6929-c2fa-51c1-a6e4-7e92edc611e7",
+            "formatString": "#,0"
+          }
+        ]
+      },
+      {
+        "name": "vw_BookPerformance",
+        "lineageTag": "455435b5-f61d-5c92-9f07-3b1839215255",
+        "columns": [
+          {
+            "name": "BookID",
+            "dataType": "int64",
+            "sourceColumn": "BookID",
+            "lineageTag": "389af628-67d9-5a74-a489-d0c4284a7464",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0"
+          },
+          {
+            "name": "Title",
+            "dataType": "string",
+            "sourceColumn": "Title",
+            "lineageTag": "e72cffb5-cee8-5b8f-ad59-081df40f2f7c",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ]
+          },
+          {
+            "name": "Author",
+            "dataType": "string",
+            "sourceColumn": "Author",
+            "lineageTag": "bf4e361d-2db1-5df2-98e1-4222f141ae39",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ]
+          },
+          {
+            "name": "Genre",
+            "dataType": "string",
+            "sourceColumn": "Genre",
+            "lineageTag": "09a13016-caf8-56f5-911f-7044aadf2464",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ]
+          },
+          {
+            "name": "Publisher",
+            "dataType": "string",
+            "sourceColumn": "Publisher",
+            "lineageTag": "8064f2de-e6ca-59c4-ac49-c11302415b71",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ]
+          },
+          {
+            "name": "ListPrice",
+            "dataType": "double",
+            "sourceColumn": "ListPrice",
+            "lineageTag": "17ad37f7-b1e5-5e9b-8740-25a123dc6496",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "\\$#,0.00;(\\$#,0.00);\\$#,0.00"
+          },
+          {
+            "name": "UnitsSold",
+            "dataType": "int64",
+            "sourceColumn": "UnitsSold",
+            "lineageTag": "52c63083-4070-5b91-9426-7c6e84ac06be",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0"
+          },
+          {
+            "name": "OrderCount",
+            "dataType": "int64",
+            "sourceColumn": "OrderCount",
+            "lineageTag": "609d682e-840f-5f1e-a39b-9f58b6635edf",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0"
+          },
+          {
+            "name": "Revenue",
+            "dataType": "double",
+            "sourceColumn": "Revenue",
+            "lineageTag": "5677316c-1dad-548d-9d13-08ad821900f7",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "\\$#,0.00;(\\$#,0.00);\\$#,0.00"
+          },
+          {
+            "name": "UnitsTradedIn",
+            "dataType": "int64",
+            "sourceColumn": "UnitsTradedIn",
+            "lineageTag": "180a1255-4b0f-5c0b-af7f-3fdb3e00637b",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0"
+          },
+          {
+            "name": "InventoryQty",
+            "dataType": "int64",
+            "sourceColumn": "InventoryQty",
+            "lineageTag": "6140fb9e-b7d6-5f63-8991-ccce810f745d",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0"
+          },
+          {
+            "name": "RevenueRank",
+            "dataType": "int64",
+            "sourceColumn": "RevenueRank",
+            "lineageTag": "87cc232b-1128-53a9-b361-f24b0f9e63b3",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0"
+          },
+          {
+            "name": "RankInGenre",
+            "dataType": "int64",
+            "sourceColumn": "RankInGenre",
+            "lineageTag": "62524a0c-9e5d-5f6a-a7da-4c29d8d48071",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "vw_BookPerformance",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Sql.Database(Server, Database),",
+                "    View = Source{[Schema = \"dbo\", Item = \"vw_BookPerformance\"]}[Data]",
+                "in",
+                "    View"
+              ]
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ]
+      },
+      {
+        "name": "vw_SupplierPurchaseSummary",
+        "lineageTag": "840958d4-a095-5e29-bf1f-2e99d2c77212",
+        "columns": [
+          {
+            "name": "SupplierID",
+            "dataType": "int64",
+            "sourceColumn": "SupplierID",
+            "lineageTag": "ea1d32ca-ff57-500f-ba54-8012ce8c8227",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0"
+          },
+          {
+            "name": "SupplierName",
+            "dataType": "string",
+            "sourceColumn": "SupplierName",
+            "lineageTag": "cbd56526-b488-589c-a017-965b7263a917",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ]
+          },
+          {
+            "name": "RelationshipType",
+            "dataType": "string",
+            "sourceColumn": "RelationshipType",
+            "lineageTag": "e98047b7-2616-5cdf-bf51-f31ced7367ce",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ]
+          },
+          {
+            "name": "SupplierStatus",
+            "dataType": "string",
+            "sourceColumn": "SupplierStatus",
+            "lineageTag": "2a8bd70e-fb19-5082-8f63-e8c2b7246d48",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ]
+          },
+          {
+            "name": "PurchaseOrders",
+            "dataType": "int64",
+            "sourceColumn": "PurchaseOrders",
+            "lineageTag": "2127444f-4890-51a5-9f96-5515e45c5087",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0"
+          },
+          {
+            "name": "ReceivedOrders",
+            "dataType": "int64",
+            "sourceColumn": "ReceivedOrders",
+            "lineageTag": "c4f5245b-24dc-5592-89b6-f381bd75b49b",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0"
+          },
+          {
+            "name": "PendingOrders",
+            "dataType": "int64",
+            "sourceColumn": "PendingOrders",
+            "lineageTag": "20e7bdae-445b-55a9-96a5-54bc7382a638",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0"
+          },
+          {
+            "name": "TotalSpend",
+            "dataType": "double",
+            "sourceColumn": "TotalSpend",
+            "lineageTag": "371010fe-7b8d-5e0c-a8e3-2af6ab651ce9",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "\\$#,0.00;(\\$#,0.00);\\$#,0.00"
+          },
+          {
+            "name": "UnitsOrdered",
+            "dataType": "int64",
+            "sourceColumn": "UnitsOrdered",
+            "lineageTag": "6e176acd-01f5-5bf6-a140-747eb3e3bc74",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0"
+          },
+          {
+            "name": "AvgUnitCost",
+            "dataType": "double",
+            "sourceColumn": "AvgUnitCost",
+            "lineageTag": "c5e986fd-2890-59c0-98e9-a7d508f7ae7c",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "\\$#,0.00;(\\$#,0.00);\\$#,0.00"
+          },
+          {
+            "name": "TitlesSupplied",
+            "dataType": "int64",
+            "sourceColumn": "TitlesSupplied",
+            "lineageTag": "4c06eb01-f9db-58a4-95ff-58340a4c94e1",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0"
+          },
+          {
+            "name": "FirstOrderDate",
+            "dataType": "dateTime",
+            "sourceColumn": "FirstOrderDate",
+            "lineageTag": "e4c20e81-886a-5fde-8aec-ced279b4d7a4",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "Short Date"
+          },
+          {
+            "name": "LastOrderDate",
+            "dataType": "dateTime",
+            "sourceColumn": "LastOrderDate",
+            "lineageTag": "eb5d4ed1-c7df-522e-80a2-d4789d967bd7",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "Short Date"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "vw_SupplierPurchaseSummary",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Sql.Database(Server, Database),",
+                "    View = Source{[Schema = \"dbo\", Item = \"vw_SupplierPurchaseSummary\"]}[Data]",
+                "in",
+                "    View"
+              ]
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ],
+        "measures": [
+          {
+            "name": "Purchase Spend",
+            "expression": [
+              "VAR Spend = SUM ( vw_SupplierPurchaseSummary[TotalSpend] ) RETURN IF ( Spend > 0, Spend )"
+            ],
+            "lineageTag": "42670c03-24c4-59ad-a38c-98bbb1834324",
+            "formatString": "\\$#,0;(\\$#,0);\\$#,0"
+          },
+          {
+            "name": "Pending Purchase Orders",
+            "expression": [
+              "SUM ( vw_SupplierPurchaseSummary[PendingOrders] )"
+            ],
+            "lineageTag": "8ba9282d-e1fb-5bc9-98f3-e9c7f52eacce",
+            "formatString": "#,0"
+          }
+        ]
+      },
+      {
+        "name": "vw_MonthlySalesSummary",
+        "lineageTag": "26b455a3-d3e7-5f0b-bb53-c947202c5d30",
+        "columns": [
+          {
+            "name": "MonthStart",
+            "dataType": "dateTime",
+            "sourceColumn": "MonthStart",
+            "lineageTag": "79be83e1-f966-546a-8e85-2d57ed732eca",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "Short Date"
+          },
+          {
+            "name": "SalesYear",
+            "dataType": "int64",
+            "sourceColumn": "SalesYear",
+            "lineageTag": "a2ca2045-91d5-5d5f-b3fc-7e812625d0bc",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0"
+          },
+          {
+            "name": "SalesMonth",
+            "dataType": "int64",
+            "sourceColumn": "SalesMonth",
+            "lineageTag": "94ddee14-81ac-5dc8-9297-77ebf4762f76",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0"
+          },
+          {
+            "name": "SalesChannel",
+            "dataType": "string",
+            "sourceColumn": "SalesChannel",
+            "lineageTag": "8a8ba357-f91f-59eb-8f11-ba8038947d1b",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ]
+          },
+          {
+            "name": "OrderCount",
+            "dataType": "int64",
+            "sourceColumn": "OrderCount",
+            "lineageTag": "2c953594-0467-5e97-94c5-564e97fa5438",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0"
+          },
+          {
+            "name": "UnitsSold",
+            "dataType": "int64",
+            "sourceColumn": "UnitsSold",
+            "lineageTag": "73b34c6e-f7f8-5324-ad96-dd76886e144b",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0"
+          },
+          {
+            "name": "GrossSales",
+            "dataType": "double",
+            "sourceColumn": "GrossSales",
+            "lineageTag": "63c7cc72-1612-5054-af16-b8422544a048",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "\\$#,0.00;(\\$#,0.00);\\$#,0.00"
+          },
+          {
+            "name": "Discounts",
+            "dataType": "double",
+            "sourceColumn": "Discounts",
+            "lineageTag": "10ab6073-6ede-524e-b706-3be1298eed6c",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "\\$#,0.00;(\\$#,0.00);\\$#,0.00"
+          },
+          {
+            "name": "NetSales",
+            "dataType": "double",
+            "sourceColumn": "NetSales",
+            "lineageTag": "c9c85f9f-0db5-5202-902c-b10714195f9d",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "\\$#,0.00;(\\$#,0.00);\\$#,0.00"
+          },
+          {
+            "name": "TaxCollected",
+            "dataType": "double",
+            "sourceColumn": "TaxCollected",
+            "lineageTag": "27d0c4fe-fbfd-539f-b075-68b0cd88ded9",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "\\$#,0.00;(\\$#,0.00);\\$#,0.00"
+          },
+          {
+            "name": "TotalCollected",
+            "dataType": "double",
+            "sourceColumn": "TotalCollected",
+            "lineageTag": "8aa61f4f-453b-5548-ba13-9ce65c5086a1",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "\\$#,0.00;(\\$#,0.00);\\$#,0.00"
+          },
+          {
+            "name": "AvgOrderValue",
+            "dataType": "double",
+            "sourceColumn": "AvgOrderValue",
+            "lineageTag": "0487c5e7-61a6-5b62-a3ff-26513b08f1d3",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "\\$#,0.00;(\\$#,0.00);\\$#,0.00"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "vw_MonthlySalesSummary",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Sql.Database(Server, Database),",
+                "    View = Source{[Schema = \"dbo\", Item = \"vw_MonthlySalesSummary\"]}[Data]",
+                "in",
+                "    View"
+              ]
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ]
+      },
+      {
+        "name": "vw_MembershipProgramPerformance",
+        "lineageTag": "f58cee5d-aa75-591e-b72e-5fc49fa21446",
+        "columns": [
+          {
+            "name": "MembershipProgramID",
+            "dataType": "int64",
+            "sourceColumn": "MembershipProgramID",
+            "lineageTag": "92c8f13d-9c8b-5b30-8290-7dbe1766027b",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0"
+          },
+          {
+            "name": "ProgramName",
+            "dataType": "string",
+            "sourceColumn": "ProgramName",
+            "lineageTag": "81a1ba60-bebb-5293-b9f5-20fd4c34c2cf",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ]
+          },
+          {
+            "name": "DiscountRate",
+            "dataType": "double",
+            "sourceColumn": "DiscountRate",
+            "lineageTag": "6e2cd146-0fca-58ec-ac8b-9348316c9fa9",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0%"
+          },
+          {
+            "name": "TotalEnrollments",
+            "dataType": "int64",
+            "sourceColumn": "TotalEnrollments",
+            "lineageTag": "737fb2a1-9494-506e-a8d8-c3fc507be15f",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0"
+          },
+          {
+            "name": "ActiveMembers",
+            "dataType": "int64",
+            "sourceColumn": "ActiveMembers",
+            "lineageTag": "76d2c420-c66c-54f7-b841-695db59e9257",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0"
+          },
+          {
+            "name": "MemberOrders",
+            "dataType": "int64",
+            "sourceColumn": "MemberOrders",
+            "lineageTag": "59f28b5e-6d8f-5be6-9cee-64cdd1130679",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0"
+          },
+          {
+            "name": "MemberNetSales",
+            "dataType": "double",
+            "sourceColumn": "MemberNetSales",
+            "lineageTag": "06b995a6-b311-5a3e-b95e-602b3fbdd695",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "\\$#,0.00;(\\$#,0.00);\\$#,0.00"
+          },
+          {
+            "name": "DiscountsGiven",
+            "dataType": "double",
+            "sourceColumn": "DiscountsGiven",
+            "lineageTag": "6f42384d-7b4f-58d0-a6cf-87f380ee2cf5",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "\\$#,0.00;(\\$#,0.00);\\$#,0.00"
+          },
+          {
+            "name": "AvgOrderValue",
+            "dataType": "double",
+            "sourceColumn": "AvgOrderValue",
+            "lineageTag": "c1be4c66-b70c-5447-b093-b9e0599bdb56",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "\\$#,0.00;(\\$#,0.00);\\$#,0.00"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "vw_MembershipProgramPerformance",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Sql.Database(Server, Database),",
+                "    View = Source{[Schema = \"dbo\", Item = \"vw_MembershipProgramPerformance\"]}[Data]",
+                "in",
+                "    View"
+              ]
+            }
+          }
+        ],
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Table"
+          }
+        ]
+      },
+      {
+        "name": "Date",
+        "lineageTag": "5a228796-45e2-587a-88fd-d3f9f562ed23",
+        "dataCategory": "Time",
+        "columns": [
+          {
+            "type": "calculatedTableColumn",
+            "name": "Date",
+            "dataType": "dateTime",
+            "isNameInferred": true,
+            "isDataTypeInferred": true,
+            "sourceColumn": "[Date]",
+            "lineageTag": "25f8e5de-5cad-5489-b935-8f255d95bb95",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "Short Date",
+            "isKey": true
+          },
+          {
+            "type": "calculatedTableColumn",
+            "name": "Year",
+            "dataType": "int64",
+            "isNameInferred": true,
+            "isDataTypeInferred": true,
+            "sourceColumn": "[Year]",
+            "lineageTag": "fde41da3-4143-5104-a105-77bccc911130",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0"
+          },
+          {
+            "type": "calculatedTableColumn",
+            "name": "Month Number",
+            "dataType": "int64",
+            "isNameInferred": true,
+            "isDataTypeInferred": true,
+            "sourceColumn": "[Month Number]",
+            "lineageTag": "b4dcef1a-bac1-5680-8cfa-7a2496d8d4f7",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "0"
+          },
+          {
+            "type": "calculatedTableColumn",
+            "name": "Month",
+            "dataType": "string",
+            "isNameInferred": true,
+            "isDataTypeInferred": true,
+            "sourceColumn": "[Month]",
+            "lineageTag": "0cbf54c8-577d-51fa-a49b-2ab757ee331e",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "sortByColumn": "Month Number"
+          },
+          {
+            "type": "calculatedTableColumn",
+            "name": "Month Start",
+            "dataType": "dateTime",
+            "isNameInferred": true,
+            "isDataTypeInferred": true,
+            "sourceColumn": "[Month Start]",
+            "lineageTag": "c65086f2-89f8-590b-8e8e-965e5b3f8d4a",
+            "summarizeBy": "none",
+            "annotations": [
+              {
+                "name": "SummarizationSetBy",
+                "value": "User"
+              }
+            ],
+            "formatString": "mmm yyyy"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Date",
+            "mode": "import",
+            "source": {
+              "type": "calculated",
+              "expression": [
+                "ADDCOLUMNS (",
+                "    CALENDAR (",
+                "        DATE ( YEAR ( MIN ( vw_SalesDetail[OrderDay] ) ), 1, 1 ),",
+                "        DATE ( YEAR ( MAX ( vw_SalesDetail[OrderDay] ) ), 12, 31 )",
+                "    ),",
+                "    \"Year\", YEAR ( [Date] ),",
+                "    \"Month Number\", MONTH ( [Date] ),",
+                "    \"Month\", FORMAT ( [Date], \"MMM\" ),",
+                "    \"Month Start\", DATE ( YEAR ( [Date] ), MONTH ( [Date] ), 1 )",
+                ")"
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "name": "d338fff2-0172-56a7-9e73-794951802ba8",
+        "fromTable": "vw_SalesDetail",
+        "fromColumn": "OrderDay",
+        "toTable": "Date",
+        "toColumn": "Date"
+      },
+      {
+        "name": "be562ac8-2c25-5620-88f2-0aabc50716ce",
+        "fromTable": "vw_SalesDetail",
+        "fromColumn": "CustomerID",
+        "toTable": "vw_CustomerSummary",
+        "toColumn": "CustomerID"
+      },
+      {
+        "name": "1ed20206-04a0-5631-8a6a-705768f51c70",
+        "fromTable": "vw_SalesDetail",
+        "fromColumn": "BookID",
+        "toTable": "vw_BookPerformance",
+        "toColumn": "BookID"
+      },
+      {
+        "name": "0091999a-c621-56e7-970a-be99d49b2edd",
+        "fromTable": "vw_SalesDetail",
+        "fromColumn": "BookID",
+        "toTable": "vw_InventoryStatus",
+        "toColumn": "BookID"
+      }
+    ],
+    "expressions": [
+      {
+        "name": "Server",
+        "kind": "m",
+        "expression": "\"localhost\" meta [IsParameterQuery=true, Type=\"Text\", IsParameterQueryRequired=true]",
+        "lineageTag": "efd803e2-94ee-5ffa-b184-ed443eb445bf",
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Text"
+          }
+        ]
+      },
+      {
+        "name": "Database",
+        "kind": "m",
+        "expression": "\"BookstoreDB\" meta [IsParameterQuery=true, Type=\"Text\", IsParameterQueryRequired=true]",
+        "lineageTag": "afdc2a8b-be91-52ca-8ae2-6c98d1e4c945",
+        "annotations": [
+          {
+            "name": "PBI_ResultType",
+            "value": "Text"
+          }
+        ]
+      }
+    ],
+    "annotations": [
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "0"
+      },
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"Server\", \"Database\", \"vw_SalesDetail\", \"vw_CustomerSummary\", \"vw_InventoryStatus\", \"vw_BookPerformance\", \"vw_SupplierPurchaseSummary\", \"vw_MonthlySalesSummary\", \"vw_MembershipProgramPerformance\"]"
+      }
+    ]
+  }
+}

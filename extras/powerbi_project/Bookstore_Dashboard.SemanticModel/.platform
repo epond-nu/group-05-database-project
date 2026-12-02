@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Bookstore_Dashboard"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "1aca833a-f2df-5f8b-bc48-9ce63a2dce02"
+  }
+}

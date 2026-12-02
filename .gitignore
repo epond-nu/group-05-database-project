@@ -1,0 +1,6 @@
+# Power BI Desktop per-machine state (data cache, local settings)
+**/.pbi/
+
+# Python
+__pycache__/
+*.pyc

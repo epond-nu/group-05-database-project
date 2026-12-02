@@ -1,0 +1,11 @@
+MembershipProgramID,ProgramName,DiscountRate,TotalEnrollments,ActiveMembers,MemberOrders,MemberNetSales,DiscountsGiven,AvgOrderValue
+1,Basic,0.0,17,14,69,2534.0,0.0,36.72
+2,Silver,0.05,7,6,45,1548.89,79.5,34.42
+3,Gold,0.1,5,5,42,1558.67,160.1,37.11
+4,Platinum,0.15,7,7,61,2204.62,375.77,36.14
+5,Student,0.1,9,9,63,1762.03,195.54,27.97
+6,Senior,0.1,5,5,34,1146.67,124.26,33.73
+7,Family,0.05,1,1,0,0.0,0.0,
+8,Educator,0.15,0,0,0,0.0,0.0,
+9,Book Club Elite,0.2,2,2,3,177.12,44.27,59.04
+10,Corporate,0.1,0,0,0,0.0,0.0,

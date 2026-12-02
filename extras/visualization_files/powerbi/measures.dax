@@ -1,0 +1,115 @@
+// =====================================================================
+// BookstoreDB - Power BI measures and Date table (Group 5)
+//
+// Table names assume the imported queries were renamed without the
+// "dbo " prefix (vw_SalesDetail, vw_InventoryStatus, ...). See the guide.
+// Create each block with  Modeling > New table  or  Modeling > New measure.
+// Put the measures in vw_SalesDetail (or a dedicated "_Measures" table).
+// =====================================================================
+
+
+// ---------- Calculated table (Modeling > New table) -------------------
+// Mark it as the date table: Table tools > Mark as date table > Date
+Date =
+ADDCOLUMNS (
+    CALENDAR (
+        DATE ( YEAR ( MIN ( vw_SalesDetail[OrderDay] ) ), 1, 1 ),
+        DATE ( YEAR ( MAX ( vw_SalesDetail[OrderDay] ) ), 12, 31 )
+    ),
+    "Year", YEAR ( [Date] ),
+    "Month Number", MONTH ( [Date] ),
+    "Month", FORMAT ( [Date], "MMM" ),
+    "Month Start", DATE ( YEAR ( [Date] ), MONTH ( [Date] ), 1 )
+)
+// Then select Date[Month] > Column tools > Sort by column > Month Number
+
+
+// ---------- Sales measures --------------------------------------------
+Net Sales =
+CALCULATE (
+    SUM ( vw_SalesDetail[NetAmount] ),
+    vw_SalesDetail[OrderStatus] <> "Cancelled"
+)
+
+Gross Sales =
+CALCULATE (
+    SUM ( vw_SalesDetail[GrossAmount] ),
+    vw_SalesDetail[OrderStatus] <> "Cancelled"
+)
+
+Member Discounts =
+CALCULATE (
+    SUM ( vw_SalesDetail[AllocatedDiscount] ),
+    vw_SalesDetail[OrderStatus] <> "Cancelled",
+    vw_SalesDetail[MembershipAtPurchase] <> "No Membership"
+)
+
+Orders =
+CALCULATE (
+    DISTINCTCOUNT ( vw_SalesDetail[OrderID] ),
+    vw_SalesDetail[OrderStatus] <> "Cancelled"
+)
+
+Cancelled Orders =
+CALCULATE (
+    DISTINCTCOUNT ( vw_SalesDetail[OrderID] ),
+    vw_SalesDetail[OrderStatus] = "Cancelled"
+)
+
+Units Sold =
+CALCULATE (
+    SUM ( vw_SalesDetail[Qty] ),
+    vw_SalesDetail[OrderStatus] <> "Cancelled"
+)
+
+Avg Order Value =
+DIVIDE ( [Net Sales], [Orders] )
+
+Online Share =
+DIVIDE (
+    CALCULATE ( [Net Sales], vw_SalesDetail[SalesChannel] = "Online" ),
+    [Net Sales]
+)
+
+Net Sales Previous Month =
+CALCULATE ( [Net Sales], DATEADD ( 'Date'[Date], -1, MONTH ) )
+
+Net Sales MoM % =
+DIVIDE ( [Net Sales] - [Net Sales Previous Month], [Net Sales Previous Month] )
+
+
+// ---------- Customer measures -----------------------------------------
+Active Customers =
+CALCULATE (
+    DISTINCTCOUNT ( vw_SalesDetail[CustomerID] ),
+    vw_SalesDetail[OrderStatus] <> "Cancelled"
+)
+
+Registered Customers =
+COUNTROWS ( vw_CustomerSummary )
+
+VIP Spend Share =
+DIVIDE (
+    CALCULATE ( SUM ( vw_CustomerSummary[LifetimeSpend] ), vw_CustomerSummary[CustomerSegment] = "VIP" ),
+    SUM ( vw_CustomerSummary[LifetimeSpend] )
+)
+
+
+// ---------- Inventory & supplier measures -----------------------------
+Titles To Reorder =
+CALCULATE (
+    COUNTROWS ( vw_InventoryStatus ),
+    vw_InventoryStatus[StockStatus] IN { "Reorder Now", "Out of Stock" }
+)
+
+Units In Stock =
+SUM ( vw_InventoryStatus[InventoryQty] )
+
+Inventory Retail Value =
+SUM ( vw_InventoryStatus[RetailValue] )
+
+Purchase Spend =
+SUM ( vw_SupplierPurchaseSummary[TotalSpend] )
+
+Pending Purchase Orders =
+SUM ( vw_SupplierPurchaseSummary[PendingOrders] )

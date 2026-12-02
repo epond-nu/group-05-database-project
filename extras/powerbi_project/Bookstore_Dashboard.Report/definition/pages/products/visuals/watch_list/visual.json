@@ -1,0 +1,289 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.15.0/schema.json",
+  "name": "watch_list",
+  "position": {
+    "x": 650,
+    "y": 186,
+    "z": 6000,
+    "height": 250,
+    "width": 610,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_InventoryStatus"
+                    }
+                  },
+                  "Property": "Title"
+                }
+              },
+              "queryRef": "vw_InventoryStatus.Title",
+              "nativeQueryRef": "Title",
+              "displayName": "Title"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_InventoryStatus"
+                    }
+                  },
+                  "Property": "StockStatus"
+                }
+              },
+              "queryRef": "vw_InventoryStatus.StockStatus",
+              "nativeQueryRef": "StockStatus",
+              "displayName": "Status"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_InventoryStatus"
+                    }
+                  },
+                  "Property": "Watch List In Stock"
+                }
+              },
+              "queryRef": "vw_InventoryStatus.Watch List In Stock",
+              "nativeQueryRef": "Watch List In Stock",
+              "displayName": "Stock"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_InventoryStatus"
+                    }
+                  },
+                  "Property": "MinimumQty"
+                }
+              },
+              "queryRef": "vw_InventoryStatus.MinimumQty",
+              "nativeQueryRef": "MinimumQty",
+              "displayName": "Min"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_InventoryStatus"
+                    }
+                  },
+                  "Property": "QtyOnOrder"
+                }
+              },
+              "queryRef": "vw_InventoryStatus.QtyOnOrder",
+              "nativeQueryRef": "QtyOnOrder",
+              "displayName": "On order"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_InventoryStatus"
+                    }
+                  },
+                  "Property": "UnitsSoldLast90Days"
+                }
+              },
+              "queryRef": "vw_InventoryStatus.UnitsSoldLast90Days",
+              "nativeQueryRef": "UnitsSoldLast90Days",
+              "displayName": "Sold 90d"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "vw_InventoryStatus"
+                    }
+                  },
+                  "Property": "DaysOfCover"
+                }
+              },
+              "queryRef": "vw_InventoryStatus.DaysOfCover",
+              "nativeQueryRef": "DaysOfCover",
+              "displayName": "Cover (days)"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "vw_InventoryStatus"
+                  }
+                },
+                "Property": "Watch List In Stock"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "objects": {
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Reorder watch list'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "subTitle": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Titles that are not Healthy'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "9D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#E3E3E3'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "8D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dropShadow": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "visualHeader": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            },
+            "showFilterRestatementButton": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

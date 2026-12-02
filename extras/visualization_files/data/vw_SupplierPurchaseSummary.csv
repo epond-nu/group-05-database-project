@@ -1,0 +1,11 @@
+SupplierID,SupplierName,RelationshipType,SupplierStatus,PurchaseOrders,ReceivedOrders,PendingOrders,TotalSpend,UnitsOrdered,AvgUnitCost,TitlesSupplied,FirstOrderDate,LastOrderDate
+1,Penguin Random House Distribution,Primary,Active,6,5,1,1752.5,145,12.09,8,2026-03-23,2026-10-10
+2,HarperCollins Wholesale,Primary,Active,5,5,0,1557.24,137,11.37,6,2026-05-09,2026-11-15
+3,Ingram Book Company,Distributor,Active,7,5,2,7247.34,738,9.82,25,2026-01-05,2026-11-25
+4,Simon and Schuster Supply,Primary,Active,2,1,1,408.16,44,9.28,2,2026-09-11,2026-09-15
+5,Macmillan Distribution,Primary,Active,5,5,0,1595.21,140,11.39,6,2026-01-27,2026-10-05
+6,Used Books Exchange Co-op,Secondary,Active,1,1,0,135.0,15,9.0,1,2026-09-25,2026-09-25
+7,Hachette Book Group Supply,Primary,Active,1,1,0,97.3,10,9.73,1,2026-11-04,2026-11-04
+8,Small Press Distribution,Secondary,Active,2,2,0,191.19,27,7.08,1,2026-05-04,2026-09-10
+9,Scholastic Wholesale,Primary,Active,5,5,0,1453.75,148,9.82,6,2026-04-02,2026-11-18
+10,Independent Publishers Alliance,Secondary,Inactive,0,0,0,0.0,0,,0,,
